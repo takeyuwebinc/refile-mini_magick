@@ -18,6 +18,6 @@ Gem::Specification.new do |spec|
   spec.require_paths = ["lib"]
 
   spec.add_dependency "refile", "~> 0.7"
-  spec.add_dependency "image_processing", "~> 1.1"
+  spec.add_dependency "image_processing", ">= 1.1", "< 3"
   spec.add_dependency "mini_magick", ">= 4.0"
 end
